@@ -1,0 +1,8 @@
+
+{
+  "name": "BuildWise AI",
+  "description": "An AI-powered construction planning platform for constructors and engineers to estimate costs, timelines, and risks efficiently.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
